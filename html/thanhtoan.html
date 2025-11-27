@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Thanh toán | FreshGarden</title>
+
+  <link rel="stylesheet" href="../css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/thanhtoan.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/transition.css">
+  <script src="../js/transition.js"></script>
+  <script src="../js/bootstrap.bundle.min.js"></script>
+  <script src="../js/thanhtoan.js"></script>
+  <script src="../js/animations.js"></script>
+</head>
+
+<body>
+    <header class="sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+            <div class="container">
+                <a class="navbar-brand" href="trangchu.html">
+                    <img src="../images/logo.jpg" alt="FreshGaden" height="80">
+                    <span class="brand-name">FreshGarden</span>
+                </a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="trangchu.html">Trang chủ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="gioithieu.html">Giới thiệu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="sanpham.html">Sản phẩm</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="giohang.html">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="cart-count">0</span>
+                            </a>
+                        </li>
+                        <li class="nav-item" id="nav-auth"></li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+
+
+<section class="checkout-wrapper container my-5">
+  <h3 class="checkout-title mb-4">
+    <i class="fa-solid fa-basket-shopping me-2 text-success"></i> Thanh toán đơn hàng
+  </h3>
+
+  <div class="row g-4">
+    <div class="col-lg-8">
+      <div class="checkout-card mb-4" id="checkout-products"></div>
+
+      <div class="checkout-card p-4 rounded shadow-sm bg-white">
+        <h5 class="mb-3"><i class="fa-solid fa-truck me-2 text-success"></i> Thông tin giao hàng</h5>
+        <form id="checkout-form">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label">Họ và tên</label>
+              <input type="text" id="fullname" class="form-control" placeholder="Nguyễn Văn A" onkeyup="ktrafullname()" required>
+              <div id="error_fullname" class="text-danger mt-1">(*)</div>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Số điện thoại</label>
+              <input type="tel" id="Phone" class="form-control" placeholder="0123456789" onkeyup="ktraPhone()" required>
+              <div id="error_Phone" class="text-danger mt-1">(*)</div>
+            </div>
+            <div class="col-12">
+              <label class="form-label">Địa chỉ giao hàng</label>
+              <input type="text" id="Address" class="form-control" placeholder="123 Đường ABC, Quận XYZ, TP.HCM" onkeyup="ktraAddress()" required>
+              <div id="error_Address" class="text-danger mt-1">(*)</div>
+            </div>
+            <div class="col-12">
+              <label class="form-label">Ghi chú (không bắt buộc)</label>
+              <textarea id="note" class="form-control" rows="2" placeholder="Ví dụ: Giao trong giờ hành chính..."></textarea>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="col-lg-4">
+      <div class="order-summary p-4 rounded shadow-sm bg-white">
+        <h5 class="fw-bold text-success">Tóm Tắt Đơn Hàng</h5>
+        <hr>
+
+        <div id="order-summary-list"></div>
+        <hr>
+
+        <div class="d-flex justify-content-between mb-2">
+          <span>Tạm tính:</span>
+          <span id="summary-subtotal">0₫</span>
+        </div>
+        <div class="d-flex justify-content-between mb-2">
+          <span>Giảm giá:</span>
+          <span id="summary-discount" class="text-danger">0₫</span>
+        </div>
+        <div class="d-flex justify-content-between mb-2">
+          <span>Phí vận chuyển:</span>
+          <span id="summary-shipping">15.000₫</span>
+        </div>
+
+        <hr>
+        <div class="d-flex justify-content-between align-items-center">
+          <strong>Tổng cộng:</strong>
+          <strong id="checkout-total" class="text-success fs-5">0₫</strong>
+        </div>
+
+        <div class="input-group my-3">
+          <input type="text" class="form-control" placeholder="Nhập mã giảm giá" id="coupon-input-2">
+          <button class="btn btn-outline-primary" id="coupon-apply-2">Áp dụng</button>
+        </div>
+
+        <div class="payment-method mt-4">
+          <h6 class="fw-bold mb-2">Phương thức thanh toán</h6>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="paymentMethod" id="pm-cod" value="COD" checked>
+            <label class="form-check-label" for="pm-cod">Thanh toán khi nhận hàng (COD)</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="paymentMethod" id="pm-bank" value="Bank">
+            <label class="form-check-label" for="pm-bank">Chuyển khoản ngân hàng</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="paymentMethod" id="pm-momo" value="MoMo">
+            <label class="form-check-label" for="pm-momo">Ví điện tử MoMo</label>
+          </div>
+        </div>
+
+        <button form="checkout-form" class="btn btn-success w-100 mt-4 py-2 fw-semibold btn-checkout">
+          <i class="fa-solid fa-credit-card me-1"></i> Xác nhận thanh toán
+        </button>
+
+        <div class="text-center mt-3">
+          <small class="text-muted">Chấp nhận thanh toán:</small>
+          <div class="d-flex justify-content-center align-items-center gap-2 mt-2">
+            <img src="../images/visa.jpg" alt="Visa" height="24">
+            <img src="../images/master card.jpg" alt="Mastercard" height="24">
+            <img src="../images/momo.jpg" alt="MoMo" height="26">
+            <img src="../images/zalopay.png" alt="ZaloPay" height="24">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <footer class="footer-section py-5 bg-dark text-white" >
+        <div class="container-fluid px-0">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <img src="../images/logo.jpg" alt="PrettyClips Logo" height="40">
+                    <p class="mt-3">FreshGarden – Rau chuẩn sạch, sống chuẩn xanh.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+                    <h5 class="footer-heading">Thông tin</h5>
+                    <ul class="footer-links">
+                        <li><a href="gioithieu.html">Về chúng tôi</a></li>
+                        <li><a href="sanpham.html">Sản phẩm</a></li>
+                        <li><a href="#">Khuyến mãi</a></li>
+                        <li><a href="#">Tin tức</a></li>
+                        <li><a href="#">Liên hệ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+                    <h5 class="footer-heading">Hỗ trợ</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Hướng dẫn mua hàng</a></li>
+                        <li><a href="#">Chính sách đổi trả</a></li>
+                        <li><a href="#">Chính sách bảo mật</a></li>
+                        <li><a href="#">Điều khoản dịch vụ</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-4 col-md-4">
+                    <h5 class="footer-heading">Liên hệ</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Đường ABC, Quận Gò Vấp, TP.HCM</li>
+                        <li><i class="fas fa-phone"></i> 1900 0000</li>
+                        <li><i class="fas fa-envelope"></i> info@FreshGarden.com</li>
+                        <li><i class="fas fa-clock"></i> 8:00 - 17:00 (Thứ 2 - Thứ 7)</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="my-4 bg-secondary">
+            
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2025 FreshGarden. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

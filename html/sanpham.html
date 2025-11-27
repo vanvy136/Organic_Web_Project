@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SẢN PHẨM MỚI</title>
+
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/sanpham.css">
+    <link rel="stylesheet" href="../css/transition.css">
+    
+    <script src="../js/jquery-3.7.1.min.js"></script>
+    <script src="../js/jquery-ui.min.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/transition.js"></script>
+    <script src="../js/sanpham.js"></script>
+</head>
+
+<body>
+<header class="sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+            <div class="container">
+                <a class="navbar-brand" href="trangchu.html">
+                    <img src="../images/logo.jpg" alt="FreshGarden Logo" height="80">
+                    <span class="brand-name">FreshGarden</span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="trangchu.html">Trang chủ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="gioithieu.html">Giới thiệu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="sanpham.html">Sản phẩm</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="giohang.html">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="cart-count">0</span>
+                            </a>
+                        </li>
+                        <li class="nav-item" id="nav-auth"></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+</header>
+        <div id="heroCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel">
+          <div class="carousel-inner rounded-3">
+            <div class="carousel-item active" style="background-image:url('../images/shop3.jpg')">
+              <div class="hero-overlay">
+                <div class="container hero-content">
+                  <div class="row">
+                    <div class="col-lg-6">
+                      <h1><b>Fresh Vegetables<br>SIMPLY DELICIOUS</b></h1>
+                      <h3><b>We supply highly quality organic products</b></h3>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item" style="background-image:url('../images/shop4.jpg')">
+              <div class="hero-overlay">
+                <div class="container hero-content">
+                  <div class="row">
+                    <div class="col-lg-6">
+                      <h1><b>Organic & Fresh<br>For Your Table</b></h1>
+                      <h3><b>Healthy choices delivered to your door</b></h3>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+
+
+        <div class="row mt-4 g-4">
+            <div class="col-md-6">
+                <div class="promo-card promo-veg h-100">
+                    <div class="row align-items-center g-0">
+                        <div class="col-7">
+                            <h3>Vegetable<br><small class="text-muted">Green World</small></h3>
+                            <h5 class="mb-2">Get 40% OFF on selected items</h5>
+                            <button type="button" class="btn btn-outline-dark" data-bs-toggle="modal" data-bs-target="#infoModal">Learn more</button>
+                        </div>
+                        <div class="col-5 text-end">
+                            <img src="../images/poster7.jpg" alt="" style="max-width:100%; border-radius:8px;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal fade" id="infoModal" tabindex="-1" aria-labelledby="infoModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-lg ">
+                <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="infoModalLabel">About FreshGarden Vegetables</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p><strong>FreshGarden</strong> cung cấp các loại rau củ hữu cơ tươi ngon được trồng theo quy trình sạch, thân thiện với môi trường.</p>
+                    <ul>
+                    <li>Giảm giá 40% cho các sản phẩm được chọn.</li>
+                    <li>Đảm bảo không hóa chất, không thuốc trừ sâu.</li>
+                    <li>Giao hàng miễn phí cho đơn từ 200.000đ.</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                    <a href="cuqua.html" class="btn btn-success">Mua ngay</a>
+                </div>
+            </div>
+            </div>
+        </div>
+
+            
+
+          <div class="col-md-6">
+            <div class="promo-card promo-fruit h-100">
+              <div class="row align-items-center g-0">
+                <div class="col-7">
+                  <h3>Fresh Fruits<br><small class="text-muted">Healthy Food</small></h3>
+                  <h5 class="mb-2">Get 60% OFF on selected items</h5>
+                  <button type="button" class="btn btn-outline-dark" data-bs-toggle="modal" data-bs-target="#fruitModal">Learn more</button>
+                </div>
+                <div class="col-5 text-end">
+                  <img src="../images/poster8.jpg" alt="" style="max-width:85%; border-radius:8px;">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="fruitModal" tabindex="-1" aria-labelledby="fruitModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content border-0 shadow">
+            <div class="modal-header bg-success-subtle">
+                <h5 class="modal-title fw-bold" id="fruitModalLabel">About Fresh Fruits</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p><strong>FreshGarden</strong> mang đến cho bạn nguồn vitamin tự nhiên dồi dào, giúp tăng cường sức khỏe và làm đẹp da mỗi ngày.</p>
+                <ul>
+                <li>Giảm giá đến 60% cho các loại trái cây theo mùa.</li>
+                <li>Nhập khẩu chính ngạch, đảm bảo tươi ngon mỗi ngày.</li>
+                <li>Giao hàng nhanh – Giữ nguyên độ tươi.</li>
+                <li>Combo đặc biệt: cam, bưởi, chanh, kiwi, táo và xoài.</li>
+                </ul>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                <a href="traicay.html" class="btn btn-success">Mua ngay</a>
+            </div>
+            </div>
+        </div>
+        </div>
+
+
+    <main class="products-page py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 mb-5 mb-lg-0">
+                    <div class="sidebar-filter">
+                        <div class="filter-widget">
+                            <h4 class="filter-title">Danh mục</h4>
+                            <ul class="filter-list">
+                                <li><a href="sanpham.html" class="active">Sản phẩm mới</a></li>
+                                <li><a href="rau.html">Rau</a></li>
+                                <li><a href="cuqua.html">Củ quả</a></li>
+                                <li><a href="nam.html">Nấm</a></li>
+                                <li><a href="traicay.html">Trái cây</a></li>
+                                <li><a href="traicaydl.html">Rau củ đông lạnh</a></li>
+                            </ul>
+                        </div>
+                        <div class="filter-widget">
+                            <h4 class="filter-title">Giá</h4>
+                            <div class="price-filter">
+                                <div id="price-slider" class="mb-3"></div>
+                                <div class="price-inputs d-flex justify-content-between">
+                                    <input type="text" id="min-price" class="form-control form-control-sm"
+                                        placeholder="Từ" value="50.000">
+                                    <span class="px-2">-</span>
+                                    <input type="text" id="max-price" class="form-control form-control-sm"
+                                        placeholder="Đến" value="300.000">
+                                </div>
+                            </div>
+                        </div>
+                        <button id="btn-apply-filter" class="btn btn-success w-100 mt-2">
+                            <i class="fas fa-filter me-2"></i>Lọc</button>
+
+                        <button class="btn btn-outline-danger w-100 mt-3">
+                            <i class="fas fa-times me-2"></i>Xóa bộ lọc</button>
+                    </div>
+                </div>
+                <div class="col-lg-9">
+                    <div class="sorting-options mb-4">
+                        <div class="row align-items-center">
+                            <h3>Top những sản phẩm mới của FreshGarden</h3>
+                            <div class="input-group d-none d-md-flex" style="width:450px;">
+                                
+                                <input id="quickSearch" class="form-control" placeholder="Tìm kiếm sản phẩm..." aria-label="search">
+                                <button class="btn" onclick="doSearch()"><i class="bi bi-search"></i></button>
+                            </div>
+                            <div class="col-md-6 text-md-end">
+                                <select class="form-select form-select-sm d-inline-block w-auto">
+                                    <option selected>Sắp xếp theo</option>
+                                    <option value="rating">Đánh giá cao</option>
+                                    <option value="price-low">Giá: Thấp đến cao</option>
+                                    <option value="price-high">Giá: Cao đến thấp</option>
+                                </select>
+                                <div class="btn-group ms-2" role="group">
+                                    <button type="button" class="btn btn-sm btn-outline-secondary active"
+                                        data-view="grid">
+                                        <i class="fas fa-th"></i>
+                                    </button>
+                                    <button type="button" class="btn btn-sm btn-outline-secondary" data-view="list">
+                                        <i class="fas fa-list"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row product-grid-view">
+                    </div>
+
+                    <div class="product-list-view d-none">
+                    </div>
+
+                    <nav aria-label="Page navigation" class="mt-5">
+                        <ul class="pagination justify-content-center">
+                            <li class="page-item disabled">
+                                <a class="page-link" href="#" tabindex="-1">Trước</a>
+                            </li>
+                            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                            <li class="page-item"><a class="page-link" href="#">2</a></li>
+                            <li class="page-item"><a class="page-link" href="#">3</a></li>
+                            <li class="page-item">
+                                <a class="page-link" href="#">Tiếp</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer-section py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <img src="../images/logo.jpg" alt="FreshGarden Logo" height="40">
+                    <p class="mt-3">FreshGarden – Rau chuẩn sạch, sống chuẩn xanh.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+                    <h5 class="footer-heading">Thông tin</h5>
+                    <ul class="footer-links">
+                        <li><a href="gioithieu.html">Về chúng tôi</a></li>
+                        <li><a href="sanpham.html">Sản phẩm</a></li>
+                        <li><a href="#">Khuyến mãi</a></li>
+                        <li><a href="#">Tin tức</a></li>
+                        <li><a href="#">Liên hệ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+                    <h5 class="footer-heading">Hỗ trợ</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Hướng dẫn mua hàng</a></li>
+                        <li><a href="#">Chính sách đổi trả</a></li>
+                        <li><a href="#">Chính sách bảo mật</a></li>
+                        <li><a href="#">Điều khoản dịch vụ</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-4 col-md-4">
+                    <h5 class="footer-heading">Liên hệ</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Đường ABC, Quận Gò Vấp, TP.HCM</li>
+                        <li><i class="fas fa-phone"></i> 1900 0000</li>
+                        <li><i class="fas fa-envelope"></i> info@FreshGarden.com</li>
+                        <li><i class="fas fa-clock"></i> 8:00 - 17:00 (Thứ 2 - Thứ 7)</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="my-4 bg-secondary">
+            
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2025 FreshGarden. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <div class="modal fade" id="quickViewModal" tabindex="-1" aria-labelledby="quickViewModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg ">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title quick-view-title" id="quickViewModalLabel">Tên sản phẩm</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img src="" class="img-fluid quick-view-image" alt="Product Image">
+                        </div>
+                        <div class="col-md-6">
+                            <div class="quick-view-price mb-3"></div>
+                            <div class="quick-view-rating mb-3"></div>
+                            <p class="quick-view-description mb-3"></p>
+                            <div class="mb-3">
+                                <strong>Mã sản phẩm:</strong> <span class="product-code"></span>
+                            </div>
+                            <div class="mb-3">
+                                <strong>Danh mục:</strong> <span class="product-category"></span>
+                            </div>
+                            <div class="mb-3">
+                                <strong>Tình trạng:</strong> <span class="product-stock"></span>
+                            </div>
+                            <div class="input-group qty-group mb-3 w-50">
+                                <button class="btn btn-outline-secondary decrease-qty" type="button">-</button>
+                                <input type="number" class="form-control qty-input text-center" value="1" min="1">
+                                <button class="btn btn-outline-secondary increase-qty" type="button">+</button>
+                            </div>
+                            <button class="btn btn-primary add-to-cart-modal w-100">
+                                <a href="#"><i class="fas fa-shopping-cart me-2" > </i></a>Thêm vào giỏ
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

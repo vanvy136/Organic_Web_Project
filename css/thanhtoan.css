@@ -1,0 +1,87 @@
+
+:root {
+    --primary-color: #31572C;   
+    --secondary-color: #90A955;  
+    --dark-color: #132A13;         
+    --light-color: #ECF39E;       
+    --success-color: #4F772D;    
+    --warning-color: #fbc02d;   
+    --info-color: #64b5f6;       
+    --danger-color: #c62828;      
+}
+.checkout-wrapper { 
+  max-width: 1200px; 
+  margin: 50px auto; 
+}
+
+.checkout-title {
+  color: var(--secondary-color);
+  font-weight: 600;
+  border-bottom: 3px solid var(--secondary-color);
+  display: inline-block;
+  margin-bottom: 25px;
+  padding-bottom: 5px;
+}
+
+.checkout-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+.product-item img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-right: 10px;
+}
+
+.order-summary {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 25px;
+  position: sticky;
+  top: 80px;
+}
+
+.order-summary h5 { 
+  color: var(--secondary-color); 
+  font-weight: 600; 
+}
+
+.order-summary hr { 
+  border-color: var(--primary-color); 
+}
+
+.order-total {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.btn-checkout {
+  width: 100%;
+  background: var(--secondary-color);
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.2s ease-in-out;
+}
+    
+.btn-checkout:hover {
+  background: var(--secondary-color);
+  transform: translateY(-2px);
+}
+
+.form-control:focus {
+  box-shadow: 0 0 0 0.25rem rgba(33, 150, 83, 0.25);
+  border-color: var(--dark-color);
+}
+#applyVoucher {
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
